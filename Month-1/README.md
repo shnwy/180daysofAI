@@ -13,15 +13,24 @@ Foundation month. Get comfortable with Python, basic data handling, and the core
 
 | Week | Focus                              | Output                          |
 |------|------------------------------------|---------------------------------|
-| 1–2  | Python fundamentals + Pandas       | Mini exercises          |
+| 1–2  | Python fundamentals + Pandas       | Mini exercises                  |
 | 3    | Practical math                     | Notes + cos similarity practice |
 | 4    | Project + Git                      | Personal Data Analyzer          |
+
+## Exercises
+
+All weekly exercises and practice problems are stored in the [`Exercises`](./Exercises/) folder.
+
+- Week 1–2 exercises cover Python fundamentals and Pandas.
+- Week 3 exercises focus on practical math (vectors, cosine similarity, basic probability).
 
 ## Project
 
 **Personal Data Analyzer**
 
 A Python tool that loads a CSV, cleans the data, calculates useful insights, and generates visualizations.
+
+Code and documentation are in the [`Project/`](./Project/) folder.
 
 ## Status
 
