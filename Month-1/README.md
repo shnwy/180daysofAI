@@ -34,4 +34,4 @@ A Python tool that loads a CSV, cleans the data, calculates useful insights, and
 
 ## Resources
 
-You can find each month resources under [Resources](./resources.md)
+You can find each month resources under [Resources](../resources.md)

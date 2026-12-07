@@ -15,7 +15,8 @@ Each month has a folder with notes, exercises, and the project.
 
 Start date: 7 Dec 26
 
-Days done: 0 / 180
+Days done: 1 / 180
 
 [Resources](/resources.md) file is for resources that i'm studying from.
+
 [Links](/links.md) file is for links worth keeping, take a look on them.
