@@ -1,6 +1,6 @@
 # Resources
 
-links worth keeping
+resources that i'm studying from
 
 ## Month NO. 1
 

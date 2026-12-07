@@ -25,10 +25,10 @@ A Python tool that loads a CSV, cleans the data, calculates useful insights, and
 
 ## Status
 
-- [ ] Week 1 completed
-- [ ] Week 2 completed
-- [ ] Week 3 completed
-- [ ] Week 4 completed
+- [ ] Week 1 (Python) completed
+- [ ] Week 2 (Pandas) completed
+- [ ] Week 3 (Math) completed
+- [ ] Week 4 (GIT) completed
 - [ ] Project finished and pushed
 - [ ] README updated with final insights
 
