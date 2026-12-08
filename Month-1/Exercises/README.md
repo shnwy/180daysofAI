@@ -11,7 +11,12 @@ Python Course Exercises from kaggle
 | 1 | Hello, Python | `hello-python.py` | ✅ |
 | 2 | Functions and Getting Help | `functions-and-getting-help.py` | ✅ |
 | 3 | Booleans and Conditionals | `booleans-and-conditionals.py` | ✅ |
-| 4 | Lists | `lists.py` | ⏳ |
+| 4 | Lists | `lists.py` | ✅ |
 | 5 | Loops and List Comprehensions | `loops-and-comprehensions.py` | ⏳ |
 | 6 | Strings and Dictionaries | `strings-and-dictionaries.py` | ⏳ |
 | 7 | Working with External Libraries | `external-libraries.py` | ⏳ |
+
+
+## Week 2
+
+Pandas Course Exercises from kaggle

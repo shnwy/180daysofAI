@@ -30,14 +30,14 @@ All weekly exercises and practice problems are stored in the [`Exercises`](./Exe
 
 A Python tool that loads a CSV, cleans the data, calculates useful insights, and generates visualizations.
 
-Code and documentation are in the [`Project/`](./Project/) folder.
+Code and documentation are in the [`Project`](./Project/) folder.
 
 ## Status
 
 - [ ] Week 1 (Python) completed
 - [ ] Week 2 (Pandas) completed
 - [ ] Week 3 (Math) completed
-- [ ] Week 4 (GIT) completed
+- [ ] Week 4 (Git) completed
 - [ ] Project finished and pushed
 - [ ] README updated with final insights
 
