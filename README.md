@@ -1,21 +1,25 @@
 # 180 Days of AI
 
-Six months of AI engineering, alongside college classes.
+I started this 180-day challenge on 7 December 2026 to learn AI engineering alongside my university courses. Each month, I practice a new set of skills and apply them in a project.
 
-Each month has a folder with notes, exercises, and the project.
+## Roadmap
 
-📅 Start : 7 Dec 26
+| Month | Focus | Planned project | Status |
+| --- | --- | --- | --- |
+| [1](Month-1/) | Python, data analysis, and practical math | Personal Data Analyzer | In progress |
+| 2 | Machine learning | Student Performance Predictor | Planned |
+| 3 | Neural networks with PyTorch | Classifier | Planned |
+| 4 | Large language models, prompting, and retrieval-augmented generation (RAG) | Document Chatbot | Planned |
+| 5 | AI agents, tool use, and evaluation | Tool-Using Agent | Planned |
+| 6 | Deployment | Full-Stack AI App | Planned |
 
-| Month | Focus | Project | Status |
-|-------|-------|---------|--------|
-| 1 | Python and practical math | Personal data analyzer | ⏳ |
-| 2 | Machine learning | Student performance predictor | Not started |
-| 3 | Neural networks and PyTorch | Classifier | Not started |
-| 4 | LLMs, prompting, and RAG | Document chatbot | Not started |
-| 5 | Agents, tool use, and evaluation | Tool-using agent | Not started |
-| 6 | Deployment | Full-stack AI app | Not started |
+## Month 1
 
+I’m building toward a command-line tool that cleans CSV files, summarizes the data, and creates charts.
 
-[Resources](/resources.md) file is for resources that i'm studying from.
+[Weekly plan](Month-1/) · [Notes](Month-1/Notes/) · [Exercises](Month-1/Exercises/)
 
-[Links](/links.md) file is for links worth keeping, take a look on them.
+## Study materials
+
+- [Resources](resources.md) — Courses and tutorials I follow
+- [Reference links](links.md) — Articles and documentation I revisit while coding

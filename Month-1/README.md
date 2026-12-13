@@ -1,50 +1,25 @@
-# Month 1: Foundation
+# Month 1 — Python, Data Analysis, and Practical Math
 
-Foundation month. Get comfortable with Python, basic data handling, and the core math ideas that show up everywhere in AI.
+This month, I’m learning to clean, analyze, and visualize data in Python. I’m also using Git to track my work in small, regular commits.
 
-## Goals
+## Weekly plan
 
-- Write clean, practical Python code (functions, classes, file handling, JSON, error handling)
-- Work with real data using NumPy, Pandas and Matplotlib
-- Understand vectors, dot product, cosine similarity, and basic probability, and implement them in code
-- Build intuition for derivatives and gradients
-- Use Git from day 1 (small, regular commits)
-- Build and publish the Personal Data Analyzer project
+| Week | Focus | Goal |
+| --- | --- | --- |
+| 1 | Python fundamentals and Git | Complete the [Python exercises](Exercises/) and write [notes](Notes/Week-1/) on selected solutions. |
+| 2 | NumPy, pandas, and Matplotlib | Clean a real CSV file and plot the results. |
+| 3 | Vectors, dot products, probability, and gradients | Implement cosine similarity in NumPy and explore how derivatives relate to gradients. |
+| 4 | Personal Data Analyzer | Build, test, and publish the command-line tool. |
 
-## Weekly Plan
+## Personal Data Analyzer
 
-| Week | Focus | Output |
-|------|-------|--------|
-| 1 | Python fundamentals + Git basics | Exercises |
-| 2 | NumPy + Pandas + plotting | Exercises on a real CSV |
-| 3 | Practical math | Notes + cosine similarity in NumPy|
-| 4 | Project | Personal Data Analyzer |
+The tool will read a CSV file, clean the data, calculate summary statistics, and generate charts. I’ll develop it using my own data and publish only an anonymized sample.
 
-## Exercises
+### Project checklist
 
-All weekly exercises and practice problems are stored in the [Exercises](./Exercises/) folder.
+- [ ] Organize the code into functions and classes.
+- [ ] Practice file handling, JSON, and error handling.
+- [ ] Add tests and document how to run the tool with one command.
+- [ ] Publish the project with the sample data and summarize the findings.
 
-- Week 1 exercises cover Python fundamentals.
-- Week 2 exercises cover NumPy, Pandas and plotting.
-- Week 3 exercises focus on practical math (vectors, cosine similarity, basic probability, gradients).
-
-## Project
-
-**Personal Data Analyzer**
-
-A command-line Python tool that loads a CSV, cleans the data, calculates useful insights, and generates visualizations. Built on my own data (anonymized sample only), with tests and a one-command run.
-
-Code and documentation are in the [Project](./Project) folder.
-
-## Status
-
-- [ ] Week 1 (Python + Git) completed
-- [ ] Week 2 (NumPy + Pandas) completed
-- [ ] Week 3 (Math) completed
-- [ ] Week 4 (Project) completed
-- [ ] Project finished and pushed
-- [ ] README updated with final insights
-
-## Resources
-
-You can find each month's resources under [Resources](../resources.md)
+[Roadmap](../README.md) · [Exercises](Exercises/) · [Notes](Notes/) · [Resources](../resources.md)
