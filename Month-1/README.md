@@ -4,12 +4,12 @@ This month, I’m learning to clean, analyze, and visualize data in Python. I’
 
 ## Weekly plan
 
-| Week | Focus | Goal |
-| --- | --- | --- |
-| 1 | Python fundamentals and Git | Complete the [Python exercises](Exercises/) and write [notes](Notes/) on selected solutions. |
-| 2 | NumPy, pandas, and Matplotlib | Clean a real CSV file and plot the results. |
-| 3 | Vectors, dot products, probability, and gradients | Implement cosine similarity in NumPy and explore how derivatives relate to gradients. |
-| 4 | [Personal Data Analyzer](#personal-data-analyzer) | Build, test, and publish the command-line tool. |
+| Week | Focus | Goal | Status |
+| --- | --- | --- | --- |
+| 1 | Python fundamentals and Git | Complete the [Python exercises](Exercises/Week-1/) and write [notes](Notes/Week-1/) on selected solutions. | Done |
+| 2 | NumPy, pandas, and Matplotlib | Clean a real CSV file and plot the results. | In progress |
+| 3 | Vectors, dot products, probability, and gradients | Implement cosine similarity in NumPy and explore how derivatives relate to gradients. | Planned |
+| 4 | [Personal Data Analyzer](#personal-data-analyzer) | Build, test, and publish the command-line tool. | Planned |
 
 ## Personal Data Analyzer
 
