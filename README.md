@@ -1,12 +1,16 @@
 # 180 Days of AI
 
-I started this 180-day challenge on 7 December 2026 to learn AI engineering alongside my university courses. Each month, I practice a new set of skills and apply them in a project.
+I started this 180-day challenge on 7 December 2026 to learn AI engineering alongside my university courses. Each month, I apply what I learn in a standalone project.
+
+This repository contains my weekly plans, notes, exercises, and study resources. I’ll publish each project in a separate repository on [GitHub](https://github.com/shnwy?tab=repositories) with code, tests, and setup instructions.
 
 ## Roadmap
 
-| Month | Focus | Planned project | Status |
+Project names link to their repositories once published. Until then, available links lead to project plans.
+
+| Month | Focus | Project | Month status |
 | --- | --- | --- | --- |
-| [1](Month-1/) | Python, data analysis, and practical math | Personal Data Analyzer | In progress |
+| [1](Month-1/) | Python, data analysis, and practical math | [Personal Data Analyzer](Month-1/README.md#personal-data-analyzer) | In progress |
 | 2 | Machine learning | Student Performance Predictor | Planned |
 | 3 | Neural networks with PyTorch | Classifier | Planned |
 | 4 | Large language models, prompting, and retrieval-augmented generation (RAG) | Document Chatbot | Planned |
@@ -15,7 +19,7 @@ I started this 180-day challenge on 7 December 2026 to learn AI engineering alon
 
 ## Month 1
 
-I’m building toward a command-line tool that cleans CSV files, summarizes the data, and creates charts.
+The Personal Data Analyzer will clean CSV files, summarize the data, and create charts from the command line.
 
 [Weekly plan](Month-1/) · [Notes](Month-1/Notes/) · [Exercises](Month-1/Exercises/)
 
